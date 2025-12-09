@@ -1,0 +1,334 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* paleta de cor - igual poça de café forte: escuro e bom demais! */
+:root {
+    --netflix-red: #E50914;
+    --dark-bg: #141414;
+    --semi-dark: #222222;
+    --text-color: #E5E5E5;
+    --light-text: #FFFFFF;
+    --border-color: #333333;
+    --card-hover-scale: 1.1;
+}
+
+/* wstilos globais — ajeitando o terreno igual mineiro arruma a varanda antes do churrasco */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    margin: 0;
+    padding-top: 70px;
+    /* menu fixo */
+    line-height: 1.6;
+}
+
+.content-wrapper {
+    max-width: 1400px;
+    /* Limita a largura máxima */
+    margin: 0 auto;
+    /* CENTRALIZAÇÃO GARANTIDA */
+    padding: 0 4%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--light-text);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin: 40px 0 20px 0;
+    text-align: center;
+    /* Centraliza o título da seção */
+}
+
+/* Menuuuuu */
+.main-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* esse box-sizing deu trabai demias sô*/
+    background-color: var(--semi-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 4%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+.main-menu .logo a {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--netflix-red);
+    text-decoration: none;
+}
+
+.main-menu .logo-accent {
+    color: white;
+}
+
+.main-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.main-menu li a {
+    text-decoration: none;
+    color: var(--text-color);
+    padding: 10px 15px;
+    display: block;
+    transition: color 0.3s;
+}
+
+.main-menu li a:hover {
+    color: var(--light-text);
+}
+
+
+/* secão sobre */
+.hero-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), var(--dark-bg)), url('https://via.placeholder.com/1600x600/333333/FFFFFF?text=Fundo+do+Hero') center/cover no-repeat;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 0 4%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: var(--netflix-red);
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--netflix-red);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #FF0A16;
+}
+
+.hero-button i {
+    margin-right: 8px;
+}
+
+
+/* Catalogo — tipo vitrine de padaria, só coisa boa */
+.carousel-row {
+    margin-bottom: 40px;
+}
+
+.carousel-row h3 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.row-list {
+    /* rolagem */
+    display: flex;
+    gap: 10px;
+    overflow-x: scroll;
+    padding-bottom: 10px;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* crollbar no Chrome, Safari e Opera */
+.row-list::-webkit-scrollbar {
+    display: none;
+}
+
+/*scrollbar no Firefox */
+.row-list {
+    scrollbar-width: none;
+}
+
+.movie-card {
+    min-width: 300px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+    position: relative;
+}
+
+.movie-card:hover {
+    /*efeito de zoom*/
+    transform: scale(var(--card-hover-scale));
+    z-index: 10;
+    box-shadow: 0 0 15px rgba(229, 9, 20, 0.7);
+}
+
+.card-thumb {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    padding: 15px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.movie-card:hover .card-info {
+    opacity: 1;
+}
+
+.card-info h4 {
+    margin: 0 0 5px 0;
+    color: white;
+}
+
+.card-info p {
+    margin: 0 0 10px 0;
+    font-size: 0.9em;
+}
+
+.card-link {
+    color: var(--netflix-red);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* formação — onde mostra os pontos de atributo igual ficha de RPG */
+.info-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.detail-card {
+    background-color: var(--semi-dark);
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid var(--netflix-red);
+}
+
+.detail-card h3 {
+    color: var(--netflix-red);
+    margin-top: 0;
+}
+
+.detail-card ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.detail-card li {
+    margin-bottom: 5px;
+}
+/*CARROSEL*/
+/* carro do ceu */
+
+.carousel-outer {
+    position: relative;
+    width: 100%;
+    overflow: hidden; /* impede os cards de escaparem */
+    margin-top: 20px;
+}
+
+.carousel-track-formacao {
+    display: flex;                /* deixa tudo na horizontal */
+    flex-wrap: nowrap;            /* IMPEDIR quebrar linha */
+    gap: 30px;                    /* espaço entre os cards */
+    transition: transform 0.4s ease-in-out;
+}
+
+.carousel-card {
+    min-width: 320px;             /* largura fixa pra permitir deslizar */
+    background-color: var(--semi-dark);
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid var(--netflix-red);
+}
+
+
+/* contaato*/
+.contact-section {
+padding-bottom: 80px;
+display: flex;
+flex-direction: column;
+align-items: center; /* Centraliza conteúdo (títulos, parágrafos, etc) */
+}
+
+
+#contact-form {
+max-width: 600px;
+margin: 20px auto;
+padding: 30px;
+background-color: var(--semi-dark);
+border-radius: 8px;
+width: 100%;
+}
+
+
+.form-group {
+margin-bottom: 20px;
+}
+
+
+label {
+display: block;
+margin-bottom: 8px;
+font-weight: 600;
+color: var(--text-color);
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--semi-dark);
+    border-top: 1px solid var(--border-color);
+    margin-top: 50px;
+    width: 100%; /* garante que o footer ocupe toda a largura */
+}

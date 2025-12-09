@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Num tô referenciando nada não, sô!-->
+    <title>DEV.Flix</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Ô trem bão! Site tá bonito demais da conta! -->
+
+    <!-- Menu principal - igual trem descendo a serra: firme e funcionando -->
+    <nav class="main-menu">
+        <div class="logo">
+            <a href="#sobre">DEV<span class="logo-accent">.Flix</span></a>
+        </div>
+        <ul>
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Sobre mim - Aqui ocê fica sabendo quem sô-->
+        <header id="sobre" class="hero-banner">
+            <div class="hero-content">
+                <h1>Felipe Alves</h1>
+                <p class="tagline">"Criatividade, simplicidade e tecnologia"</p>
+
+                <p>Desenvolvo soluções modernas unindo infraestrutura, segurança e desenvolvimento.
+                    Busco criar ambientes estáveis, protegidos e funcionais, sempre prezando por clareza e desempenho.
+                </p>
+
+                <p>Sou estudante de <strong>Ciência da Computação</strong> e atuo com ferramentas como
+                    <strong>pfSense</strong>,
+                    <strong>FortiGate</strong>, <strong>Zabbix</strong>.
+                </p>
+
+                <a href="#portfolio" class="hero-button"><i class="fa-solid fa-play"></i> Ver Projetos Agora</a>
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+
+            <!-- Seção Formação - Aqui tem estudo, uai! -->
+            <section id="formacao" class="content-section">
+                <h2><i class="fa-solid fa-graduation-cap"></i> Formação e Habilidades Técnicas</h2>
+
+
+                <div class="carousel-outer">
+                    <button class="carousel-btn left" onclick="moveCarouselFormacao(-1)">❮</button>
+
+                    <!--igual RPG, quando a gente upa essas habilidades -->
+
+                    <div class="carousel-track-formacao" id="track-formacao">
+                        <article class="carousel-card">
+                            <h3><i class="fa-solid fa-user-graduate"></i> Formação & Certificações</h3>
+                            <ul>
+                                <li><strong>Cursando:</strong> Bacharelado em Ciência da Computação.</li>
+                                <li><strong>Idiomas:</strong> Inglês Intermediário.</li>
+                                <li><strong>Pacote Office:</strong> Avançado.</li>
+                                <li><strong>Cursos:</strong> pfSense, FortiGate, Segurança Corporativa.</li>
+                            </ul>
+                        </article>
+                        <article class="carousel-card">
+                            <h3><i class="fa-solid fa-list-check"></i> Hard Skills</h3>
+                            <ul>
+                                <li><strong>Desenvolvimento:</strong> C#, Java, Python, JavaScript.</li>
+                                <li><strong>Infra & Segurança:</strong> pfSense, FortiGate, Zabbix, VLANs, TCP/IP.</li>
+                                <li><strong>Sistemas Operacionais:</strong> Windows Server, Linux.</li>
+                            </ul>
+                        </article>
+                        <article class="carousel-card">
+                            <h3><i class="fa-solid fa-handshake"></i> Soft Skills</h3>
+                            <ul>
+                                <li>Trabalho em equipe</li>
+                                <li>Resolução de problemas</li>
+                                <li>Comunicação clara</li>
+                                <li>Aprendizado rápido</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <button class="carousel-btn right" onclick="moveCarouselFormacao(1)">❯</button>
+                </div>
+            </section>
+
+            <hr>
+
+            <!--Os projetos bão, só num é mior que pão de queijo quente -->
+            <section id="portfolio" class="content-section">
+                <h2>Catálogo de Projetos Recentes</h2>
+
+
+                <div class="carousel-row">
+                    <h3>Projetos com C# e Java</h3>
+
+
+                    <div class="row-list">
+
+
+                        <!-- Projeto Cofrinho em Java - esse aqui guarda moeda até em dolares, sô! -->
+                        <article class="movie-card">
+                            <img src=""
+                                alt="Cofrinho Java" class="card-thumb">
+                            <div class="card-info">
+                                <h4>Projeto Cofrinho (Java)</h4>
+                                <p>Sistema em Java para gerenciar e converter moedas — igual cofrinho de RPG, só que sem
+                                    goblin roubando.</p>
+                                <a href="https://github.com/MeiaSuja53/Cofrinho_digital/tree/main/sistema" target="_blank" class="card-link">Ver Código</a>
+                            </div>
+                        </article>
+
+
+                       <!-- <article class="movie-card">
+                            <img src=""
+                                alt="Projeto Python" class="card-thumb">
+                            <div class="card-info">
+                                <h4>Automação de Infra</h4>
+                                <p>Monitoramento de rede.</p>
+                                <a href="#" target="_blank" class="card-link">Detalhes</a>
+                            </div>
+                        </article> 
+
+
+                        <article class="movie-card">
+                            <img src=""
+                                alt="Projeto C#" class="card-thumb">
+                            <div class="card-info">
+                                <h4>Aplicação Desktop C#</h4>
+                                <p>Ferramenta de gestão.</p>
+                                <a href="#" target="_blank" class="card-link">Detalhes</a>
+                            </div>
+                        </article> 
+                                -->
+                    </div>
+                </div>
+            </section>
+
+            <hr>
+
+            <!-- Seção Contato -->
+            <section id="contato" class="content-section contact-section">
+                <h2><i class="fa-solid fa-envelope"></i> Fale Comigo</h2>
+                <p>Preencha o formulário abaixo para entrar em contato.</p>
+
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" id="submit-btn">Enviar Mensagem</button>
+                </form>
+
+                <p id="feedback-message" class="hidden"></p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Sr.Alves © 2025. </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
